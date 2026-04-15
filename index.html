@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anurag Tiwari - Safalta Ki Raah</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Rozha+One&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #0f0b08;
+            --glass: rgba(255, 255, 255, 0.07);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+        body {
+            background-color: var(--dark);
+            /* Aapke dwara mangi gayi background image style */
+            background-image: linear-gradient(to bottom, rgba(15, 11, 8, 0.8), rgba(15, 11, 8, 0.9)), 
+                              url('https://www.transparenttextures.com/patterns/stardust.png');
+            color: #fff;
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        /* Welcome Screen */
+        #welcome-screen {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100vh;
+            background: #000; display: flex; justify-content: center; align-items: center;
+            z-index: 10000; transition: 1.5s ease-in-out;
+        }
+
+        .welcome-content h1 {
+            font-family: 'Rozha One', serif;
+            font-size: 3.5rem;
+            color: var(--gold);
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.8);
+        }
+
+        /* Hero / Header Section */
+        header {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+        }
+
+        /* Profile Image with Gold Ring */
+        .profile-container {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 4px solid var(--gold);
+            object-fit: cover;
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.4);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .hero-title {
+            font-family: 'Rozha One', serif;
+            font-size: 4rem;
+            color: var(--gold);
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            color: #bbb;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+
+        /* Story Grid Section */
+        .story-grid {
+            padding: 80px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 40px;
+            border-radius: 25px;
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: center;
+            position: relative;
+        }
+
+        .glass-card:hover {
+            transform: scale(1.05);
+            background: rgba(212, 175, 55, 0.08);
+            border-color: var(--gold);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .glass-card h3 {
+            font-family: 'Rozha One', serif;
+            color: var(--gold);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .glass-card p {
+            line-height: 1.8;
+            color: #ddd;
+        }
+
+        /* Contact Footer Section */
+        .contact-footer {
+            padding: 100px 20px;
+            text-align: center;
+            background: linear-gradient(to top, #000, transparent);
+        }
+
+        .contact-container {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            text-decoration: none;
+            color: #fff;
+            transition: 0.3s;
+        }
+
+        .contact-circle {
+            width: 80px; height: 80px;
+            border-radius: 50%;
+            border: 1px solid var(--gold);
+            display: flex; align-items: center; justify-content: center;
+            background: var(--glass);
+            margin: 0 auto 15px;
+            font-size: 0.8rem;
+            color: var(--gold);
+        }
+
+        .contact-item:hover .contact-circle {
+            background: var(--gold);
+            color: #000;
+            box-shadow: 0 0 25px var(--gold);
+            transform: translateY(-10px);
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.8rem; }
+            .profile-img { width: 160px; height: 160px; }
+            .story-grid { padding: 40px 5%; }
+            .contact-container { gap: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h1>स्वागत है</h1>
+            <p style="text-align: center; color: #555; letter-spacing: 5px;">ANURAG TIWARI</p>
+        </div>
+    </div>
+
+    <header>
+        <div class="profile-container">
+            <img src="22.png" alt="Anurag Tiwari" class="profile-img">
+        </div>
+        <h1 class="hero-title">अनुराग तिवारी</h1>
+        <p class="hero-subtitle">संघर्ष, लगन और परिवार की कहानी</p>
+    </header>
+
+    <section class="story-grid">
+        <div class="glass-card">
+            <h3>सफलता की राह</h3>
+            <p>जब मैं केवल 10 साल का था, तब मैंने अपने परिवार के साथ घर छोड़ दिया था। परिस्थितियाँ ऐसी थीं कि अपने सपनों के लिए दूर जाना पड़ा। प्रयागराज के अकौधा में बिताए वो दिन मेरी सबसे बड़ी सीख हैं।</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>मेरा परिचय</h3>
+            <p>मैं मध्य प्रदेश का निवासी हूँ और वर्तमान में प्रयागराज में रहकर अपने सपनों को हकीकत में बदल रहा हूँ। मैं एक वेब डेवलपर बनने के लिए निरंतर प्रयास कर रहा हूँ।</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>माँ का आशीर्वाद</h3>
+            <p>मेरे पिता श्री मंगलेश्वर तिवारी और माता श्रीमती उषा देवी की सीख ने मुझे कभी टूटने नहीं दिया। माँ का आशीर्वाद ही मेरी सच्ची ताकत और प्रेरणा है।</p>
+        </div>
+    </section>
+
+    <section style="padding: 0 10% 100px;">
+        <div class="glass-card" style="max-width: 1000px; margin: 0 auto; text-align: left; border-left: 5px solid var(--gold);">
+            <h2 style="font-family: 'Rozha One', serif; color: var(--gold); margin-bottom: 20px;">मेरी ज़ुबानी ✨</h2>
+            <p style="font-size: 1.1rem; line-height: 2;">
+                बचपन से ही जीवन आसान नहीं था, लेकिन हौसला बहुत बड़ा था। कभी पैसों की कमी, कभी अकेलापन, तो कभी मुश्किल हालात—सब कुछ सहते हुए भी मैंने हार नहीं मानी। भाई अभिषेक तिवारी के साथ बिताया वह समय मुझे याद दिलाता है कि मेहनत कभी बेकार नहीं जाती। आज यह सफर जारी है और मंज़िल ज़रूर मिलेगी।
+            </p>
+        </div>
+    </section>
+
+    <section class="contact-footer">
+        <h2 style="font-family: 'Rozha One', serif; color: var(--gold);">संपर्क करने के लिए</h2>
+        <div class="contact-container">
+            <a href="mailto:atiwari52276@gmail.com" class="contact-item">
+                <div class="contact-circle">EMAIL</div>
+                <span>atiwari52276@gmail.com</span>
+            </a>
+            <a href="tel:+917985015830" class="contact-item">
+                <div class="contact-circle">CALL</div>
+                <span>+91 7985015830</span>
+            </a>
+        </div>
+        <p style="margin-top: 80px; color: #444; font-size: 0.9rem;">© 2026 अनुराग तिवारी | मंज़िल की ओर एक कदम ✨</p>
+    </section>
+
+    <script>
+        // Start Screen Logic
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const screen = document.getElementById('welcome-screen');
+                screen.style.opacity = '0';
+                screen.style.transform = 'translateY(-100%)';
+                setTimeout(() => screen.style.display = 'none', 1500);
+            }, 3000); // 3 seconds tak dikhega
+        });
+    </script>
+</body>
+</html>
